@@ -1,0 +1,13 @@
+bin/
+obj/
+uploads/
+node_modules/
+dist/
+coverage-results/
+.cursor/
+AGENTS.md
+docs/CHECKPOINTS.md
+docs/CHECKPOINTS-PROTOCOLO.md
+.env
+*.user
+.vs/
